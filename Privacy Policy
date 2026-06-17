@@ -1,0 +1,39 @@
+# Privacy Policy
+Privacy Policy
+Last updated: June 17, 2026
+
+This Privacy Policy describes how JLPT N3 Study ("we", "our", or "the App") handles your information when you use our mobile application.
+
+Information We Collect
+
+JLPT N3 Study does not collect, store, or transmit any personal information. The App operates entirely offline and does not require an internet connection for core functionality.
+
+Data Storage
+
+All data, including your study progress, quiz results, and SRS (Spaced Repetition System) review history, is stored locally on your device using local storage (localforage). No data is sent to any external server or third party.
+
+No Account Required
+
+The App does not require you to create an account, log in, or provide any personal information such as your name, email address, or phone number.
+
+Third-Party Services
+
+The App does not integrate any third-party analytics, advertising, or tracking services. No data is shared with any third party.
+
+Internet Permission
+
+The only network permission requested is INTERNET, which is used solely by the Capacitor framework for potential WebView functionality. The App does not transmit any user data over the network.
+
+Children's Privacy
+
+The App does not knowingly collect any personal information from children under the age of 13.
+
+Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Changes will be posted within the App or at our distribution page.
+
+Contact Us
+
+ivanng611@gmail.com
+
+If you have any questions about this Privacy Policy, please contact the developer at the email address listed on the Google Play Store listing.
